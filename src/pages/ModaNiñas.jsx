@@ -99,7 +99,7 @@ const ModaNiñas = () => {
 
           <div className="products-grid">
             <ProductCard 
-              img="/public/multimedia/camiseta roja niña.jpg"
+              img="/multimedia/camiseta_roja_niña.jpg"
               name="Camisa Corazones Roja"
               description="Camiseta roja con corazones dorados, perfecta para las más pequeñas de la casa."
               color="Rojo"
@@ -109,7 +109,7 @@ const ModaNiñas = () => {
               age="1-3"
             />
             <ProductCard 
-              img="/public/multimedia/camisa amarilla niña.png"
+              img="/multimedia/camisa_amarilla_niña.png"
               name="Camisa Estrellitas Amarilla"
               description="Camisa amarilla brillante con estampado de estrellitas plateadas, muy alegre."
               color="Amarillo"
@@ -120,7 +120,7 @@ const ModaNiñas = () => {
             />
 
             <ProductCard 
-            img="/public/multimedia/camisa niña verde.jpg"
+            img="/multimedia/camisa_niña_verde.jpg"
             name="Camisa Gatitos Verde"
             description="Camisa verde menta, suave y cómoda para uso diario"
             color="Verde"
@@ -131,7 +131,7 @@ const ModaNiñas = () => {
             />
 
             <ProductCard 
-            img= "/public/multimedia/vestido rosa niña.png"
+            img= "/multimedia/vestido_rosa_niña.png"
             name= "Vestido Princesa Rosa"
             description= "Vestido rosa con tul y detalles brillantes, perfecto para fiestas."
             color= "Rosa"
@@ -143,7 +143,7 @@ const ModaNiñas = () => {
             />
 
              <ProductCard 
-            img= "/public/multimedia/vestido azul niña.png"
+            img= "/multimedia/vestido_azul_niña.png"
             name= "Vestido de Fiesta Azul"
             description= "Vestido azul con detalles en encaje, ideal para fiestas y celebraciones."
             color= "Azul"
@@ -155,7 +155,7 @@ const ModaNiñas = () => {
             />
 
             <ProductCard 
-            img= "/public/multimedia/vestido blaco niña.png"
+            img= "/multimedia/vestido_blaco_niña.png"
             name= "Vestido Casual Blanco"
             description= "Vestido blanco casual comodo para el dia a dia."
             color= "Blanco"
@@ -167,7 +167,7 @@ const ModaNiñas = () => {
 
 
             <ProductCard 
-            img= "/public/multimedia/pantalon verde niña.png"
+            img= "/multimedia/pantalon_verde_niña.png"
             name= "Pantalón Cómodo Verde"
             description= "Pantalón verde suave perfecto para gran movimiento."
             color= "Verde"
@@ -178,7 +178,7 @@ const ModaNiñas = () => {
             />
 
             <ProductCard 
-            img= "/public/multimedia/jogger morado niña.png"
+            img= "/multimedia/jogger_morado_niña.png"
             name= "Pantalón Jogger Morado"
             description= "Jogger morado con cordón ajustable, cómodo y moderno."
             color= "Morado"
@@ -189,7 +189,7 @@ const ModaNiñas = () => {
             />
 
             <ProductCard 
-            img= "/public/multimedia/short rojo niña.png"
+            img= "/multimedia/short_rojo_niña.png"
             name= "Short Rojo Niña"
             description= "Short rojo elegante,para eventos especiales."
             color= "Rojo"
@@ -200,7 +200,7 @@ const ModaNiñas = () => {
             />
 
             <ProductCard 
-              img= "/public/multimedia/medias blancas para niñas.jpg"
+              img= "/multimedia/medias_blancas_para_niñas.jpg"
               name= "Medias Blancas Clásicas"
               description= "Medias blancas para combinar con cualquier look."
               color= "Blanco"
@@ -211,7 +211,7 @@ const ModaNiñas = () => {
             />
 
              <ProductCard 
-              img= "/public/multimedia/medias rosas niñas.jpg"
+              img= "/multimedia/medias_rosas_niñas.jpg"
               name= "Medias Princesas Rosas"
               description= "Medias con lindo diseño, suaves y cómodas para todo el dia."
               color= "Rosa"
@@ -222,7 +222,7 @@ const ModaNiñas = () => {
             />
 
              <ProductCard 
-              img= "/public/multimedia/media azules niña.jpg"
+              img= "/multimedia/media_azules_niña.jpg"
               name= "Medias Azules"
               description= "Medias azules con diseño colorido y llamativas."
               color= "Azul"
