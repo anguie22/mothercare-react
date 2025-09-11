@@ -1,13 +1,12 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import {routerApp} from './routes/routerApp'
 import './index.css'
-import ModaNiñas from './pages/ModaNiñas'
-import ModaNiños from './pages/ModaNiños'
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <ModaNiñas />
-    <ModaNiños />
+    <RouterProvider router={createBrowserRouter(routerApp)} />
   </StrictMode>,
 )
