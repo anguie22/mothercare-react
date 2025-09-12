@@ -1,0 +1,244 @@
+/* === OFERTAS === */
+.hero-offers {
+  background: linear-gradient(135deg, #ffdee9, #b5fffc);
+  padding: 40px 20px;
+  text-align: center;
+  color: #333;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.countdown-timer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.timer-item {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.timer-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ff4081;
+  display: block;
+}
+
+.timer-label {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* === MEGA OFERTA === */
+.featured-offers {
+  padding: 60px 20px;
+  background: #fff6f8;
+}
+
+.mega-offer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.offer-badge {
+  background: #ff4081;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  align-self: flex-start;
+}
+
+.offer-content { flex: 1; }
+
+.price-comparison {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.new-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff4081;
+}
+
+.discount {
+  background: #ff4081;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.btn-offer {
+  background: linear-gradient(135deg, #ff6b9d, #c44569);
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-offer:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 107, 157, 0.3);
+}
+
+.offer-image {
+  width: 500px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* === FLASH DEALS === */
+.flash-deals {
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.deal-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.deal-card:hover { transform: translateY(-5px); }
+
+.deal-badge {
+  background: #ff4081;
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 5px 10px;
+  border-radius: 0 0 8px 0;
+  position: absolute;
+}
+
+.deal-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.deal-info { padding: 15px; }
+
+.deal-prices {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.btn-deal {
+  background: #3caee4;
+  color: #fff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-deal:hover { background: #3299c9; }
+
+/* === BUNDLE OFFERS === */
+.bundle-offers {
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.bundles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.bundle-card {
+  background: #fff6f8;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.bundle-card:hover { transform: translateY(-5px); }
+
+.bundle-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.savings {
+  background: #ff4081;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.bundle-items { margin-bottom: 15px; }
+
+.bundle-price {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.btn-bundle {
+  background: linear-gradient(135deg, #ff6b9d, #c44569);
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.btn-bundle:hover { transform: translateY(-2px); }

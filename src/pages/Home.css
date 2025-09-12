@@ -1,0 +1,187 @@
+.carrusel {
+  margin-top: 20px;
+  max-width: 1200px;
+  margin: 20px auto;
+}
+
+.video-section {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: #fff6f8;
+}
+
+.video-mini {
+  width: 90%;
+  height: 800px;
+  object-fit: contain;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border: 3px solid black;
+}
+
+.card-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 40px auto;
+  max-width: 1000px;
+    background-color: #f3f0f0;
+}
+
+.card {
+  width: 200px;
+  height: 300px;
+  perspective: 1000px;
+}
+
+.card-inner {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+  position: relative;
+}
+
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 5px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-back {
+  background: #f0cdd7;
+  color: #3caee4;
+  transform: rotateY(180deg);
+  flex-direction: column;
+  padding: 1rem;
+  text-align: center;
+}
+
+.lista-opciones {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+    background-color: #e8ebec;
+}
+
+.lista-opciones h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.lista-opciones h3 {
+  font-size: 1.4rem;
+  color: #e5e7e9;
+}
+
+.productos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+ 
+}
+
+.categoria {
+  text-align: center;
+}
+
+.producto {
+  background: #fff;
+  padding: 3px;
+  border: 2px solid #f0cdd7;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.reseñas-section {
+    background-color: #f9f9f9;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.reseñas-header h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #0e6777;
+}
+
+.reseñas-header p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.reseñas-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.reseña-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    display: flex;
+    text-align: left;
+    gap: 20px;
+}
+
+.reseña-nombre {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.reseña-estrellas {
+    color: #ffc107;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.reseña-texto {
+    color: #555;
+    line-height: 1.6;
+    font-style: italic;
+}
